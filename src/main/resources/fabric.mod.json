@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "mob-morphing",
+  "version": "1.0.0",
+  "name": "Mob Morphing",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.orca.mobmorphing.MobMorphing"]
+  },
+  "mixins": [
+    "mob-morphing.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
